@@ -1,0 +1,13 @@
+node_modules/
+models/*.onnx
+work/
+out/
+*.mp4
+*.mov
+*.mkv
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db

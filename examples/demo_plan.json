@@ -1,0 +1,14 @@
+{
+  "effects": [
+    {"fx": "ui-kit", "start": 0.0, "end": 2.4, "text": "@kmanafti", "sub": "RVM ONNX Ready (0$)"},
+    {"fx": "chrome-word", "start": 2.4, "end": 4.4, "text": "CHROME"},
+    {"fx": "layered-captions", "start": 4.4, "end": 6.4, "text": "LAYERED|captions"},
+    {"fx": "notebook", "start": 6.4, "end": 8.4, "text": "Notebook", "sub": "100% local · Zero green screen"},
+    {"fx": "growth-curve", "start": 8.4, "end": 10.6, "text": "@kmanafti", "to": "98.7K", "pill": "from 0"},
+    {"fx": "sfx-timeline", "start": 10.6, "end": 12.8, "text": "SFX TIMELINE"},
+    {"fx": "logo-skyline", "start": 12.8, "end": 14.8, "text": "Pr|CapCut|Ae|RVM|Python|Resolve"},
+    {"fx": "exploding-captions", "start": 14.8, "end": 16.8, "text": "RVM|FX|0$|3D|AI|PRO"},
+    {"fx": "confetti-slam", "start": 16.8, "end": 18.8, "text": "FREE PACK", "pill": "@KMANAFTI · 100% LOCAL · 0$"},
+    {"fx": "speed-ramp", "start": 18.8, "end": 20.8, "to": 4.8}
+  ]
+}

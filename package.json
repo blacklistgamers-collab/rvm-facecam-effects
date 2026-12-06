@@ -1,0 +1,14 @@
+{
+  "name": "rvm-facecam-effects",
+  "version": "1.0.0",
+  "description": "10 animated face-cam motion effects rendered cleanly behind your head with RVM ONNX (zero green screen, 100% local, MIT).",
+  "main": "render_effects.js",
+  "scripts": {
+    "render": "node render_effects.js"
+  },
+  "author": "@kmanafti (blacklistgamers-collab)",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer-core": "^23.11.1"
+  }
+}
